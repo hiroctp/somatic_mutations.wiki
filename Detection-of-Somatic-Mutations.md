@@ -13,7 +13,7 @@ Somatic mutations were identified in a reference-based manner using the pathogen
 5. Run script _02-identify_INDEL.pl_ to extract variants according to the reference table grep_info_INDEL.tsv  
 `perl 02-extract_INDEL.pl extracted_SAMPLE.bam grep_info_INDEL.tsv > outINDEL.BATCH`  
 6. Merge results and assign final annotation at gene level  
-`perl merge_out.pl BATCH GENE full_barcodes > merged.GENE`  
+`perl 03-merge_out.pl BATCH GENE full_barcodes > merged.GENE`  
 	For each gene, cells are annotated based on the following criteria:  
 	- A cell with at least one site containing an ALT allele is annotated as ALT for the gene 
 	- A cell without any ALT sites but with at least one site containing a REF allele is annotated as REF 
