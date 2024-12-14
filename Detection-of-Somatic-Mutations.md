@@ -6,9 +6,9 @@ Xianjie Huang, Yuanhua Huang, Cellsnp-lite: an efficient tool for genotyping sin
 ## Steps
 1. Generate a smaller BAM file for interested genes using samtools. 
 2. Run _cellsnp-lite_ with BAM file with --minCOUNT = 1. 
-3. Run script _01-parse_cellsnp.pl_ to generate **cellsnp.SAMPLE.parsed.out** table. 
+3. Run script _01-parse_cellsnp.pl_ to generate **cellsnp.SAMPLE.parsed.out** table.  
 `perl 01-parse_cellsnp.pl cellsnp_out/cellSNP.cells.vcf.gz > cellSNP.parsed.out`
-4. Run script _02-extract_SNV.pl_ to extract cells with variants from **cellsnp.SAMPLE.parsed.out** according to the reference table **grep_info_SNV.tsv**. 
+4. Run script _02-extract_SNV.pl_ to extract cells with variants from **cellsnp.SAMPLE.parsed.out** according to the reference table **grep_info_SNV.tsv**.  
 `perl 02-extract_SNV.pl cellSNP.parsed.out grep_info_SNV.tsv > outSNV.SAMPLE` 
 5. Run script _02-identify_INDEL.pl_ to extract variants according to the reference table grep_info_INDEL.tsv 
 `perl 02-extract_INDEL.pl extracted_SAMPLE.bam grep_info_INDEL.tsv > outINDEL.SAMPLE` 
