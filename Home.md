@@ -2,7 +2,7 @@ Welcome to the somatic_mutations wiki!
 
 
 ## Steps
-1. Generate a smaller BAM file for interested genes. 
+1. Generate a smaller BAM file for interested genes using samtools. 
 2. Run _cellsnp-lite_ with BAM file with --minCOUNT = 1. 
 3. Run script _01-parse_cellsnp.pl_ to generate **cellsnp.SAMPLE.parsed.out** table. 
 4. Run script _02-extract_SNV.pl_ to extract cells with variants from **cellsnp.SAMPLE.parsed.out** according to the reference table **grep_info_SNV.tsv**. 
